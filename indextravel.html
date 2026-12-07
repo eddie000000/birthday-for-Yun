@@ -92,71 +92,87 @@ const TRIP = {
         { start: "13:25", end: "14:45", stay: "80 分", place: "入境、提行李、走到 Skyliner", tags: ["walk"], how: "成田第 2 航廈內", note: "預留 80 分。若較早放行，改搭早一班。", map: "https://www.google.com/maps/search/?api=1&query=%E6%88%90%E7%94%B0%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC2%E8%88%AA%E5%BB%88", mapLabel: "成田第2航廈" },
         { start: "15:02", end: "15:38", stay: "36 分", place: "成田第 2 航廈 → 日暮里", tags: ["skyliner"], how: "Skyliner 40 號，中途不停", cost: "¥2,580／人", note: "星期日時刻。若 14:40 已在月台，改搭 14:42 的 38 號（15:18 到）。指定席要買券，不能只刷西瓜卡。", map: "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9A%AE%E9%87%8C%E7%AB%99", mapLabel: "日暮里站" },
         { start: "15:38", end: "16:00", stay: "20 分", place: "日暮里 → The Barn Tokyo", tags: ["jr", "walk"], how: "山手線外迴 1 站到鶯谷北口，步行 4 分。或從日暮里直走約 12 分。", cost: "Suica 實扣", note: "15:00 後可入住。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
-        { start: "16:00", end: "17:15", stay: "75 分", place: "飯店放行李、休息", note: "第一天不排景點。" },
-        { start: "17:15", end: "17:35", stay: "20 分", place: "飯店 → 阿美橫町", tags: ["walk", "jr"], how: "步行約 15–20 分，或鶯谷搭 1 站到御徒町／上野", map: "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA", mapLabel: "阿美橫町" },
-        { start: "17:35", end: "19:30", stay: "約 2 小時", place: "阿美橫町逛街、吃晚餐", must: true, note: "攤商多在 19:00–20:00 收，17:15 出門才看得到店。", map: "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA", mapLabel: "阿美橫町" },
-        { start: "19:30", end: "20:00", stay: "30 分", place: "回 The Barn Tokyo", tags: ["walk", "jr"], how: "原路步行，或山手線回鶯谷北口", note: "明天 07:15 出門，早點休息。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
+        { start: "16:00", end: "16:40", stay: "40 分", place: "飯店放行李、休息", note: "第一天不排景點。抵達已過午餐時間，下一餐當晚午餐／早晚餐。" },
+        { start: "16:40", end: "17:40", stay: "約 1 小時", place: "午餐｜信濃路 鶯谷店", must: true, how: "鶯谷北口步行約 1 分，就在飯店附近", note: "抵達後晚午餐。居酒屋／食堂，07:00–23:50。", map: "https://maps.app.goo.gl/tGZJr37NQoQmefwy5", mapLabel: "信濃路 鶯谷店" },
+        { start: "17:40", end: "18:00", stay: "20 分", place: "飯店／鶯谷 → 阿美橫町", tags: ["walk", "jr"], how: "步行約 15–20 分，或鶯谷搭 1 站到御徒町／上野", map: "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA", mapLabel: "阿美橫町" },
+        { start: "18:00", end: "19:00", stay: "約 1 小時", place: "阿美橫町逛街", must: true, note: "攤商多在 19:00–20:00 收。可順便買明天迪士尼早餐。", map: "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E7%BE%8E%E6%A9%AB%E7%94%BA", mapLabel: "阿美橫町" },
+        { start: "19:00", end: "20:00", stay: "約 1 小時", place: "晚餐｜らーめん 鴨to葱 上野御徒町本店", must: true, how: "御徒町北口步行約 1 分，阿美橫町內", note: "現金、先買食券再排隊；熱門時段可能排 30–60 分。", map: "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93+%E9%B4%A8to%E8%91%B1+%E4%B8%8A%E9%87%8E6-4-15", mapLabel: "らーめん 鴨to葱 上野御徒町本店" },
+        { start: "20:00", end: "20:30", stay: "30 分", place: "回 The Barn Tokyo", tags: ["walk", "jr"], how: "原路步行，或山手線回鶯谷北口", note: "明天 07:15 出門，早點休息。記得帶好明天早餐。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
       ],
     },
     {
       date: "12/14", week: "一", title: "東京迪士尼樂園",
       sticker: "02_829258314.png",
       routeImg: "route_day2.png",
+      extraRouteImgs: [
+        { img: "route_day2_disney_official.png", title: "🏰 迪士尼園內動線（官方地圖標註版）" },
+        { img: "route_day2_disney_simple.png", title: "✨ 迪士尼園內動線（簡化速查版）" },
+      ],
       routeUrl: "https://www.google.com/maps/dir/The+Barn+Tokyo/Tokyo+Station/Tokyo+Disneyland",
       items: [
+        { start: "07:00", end: "07:15", stay: "15 分", place: "早餐｜前一晚買好", note: "在飯店或路上吃（建議 Day1 阿美橫町／便利店先買）。" },
         { start: "07:15", end: "08:25", stay: "70 分", place: "飯店 → 迪士尼樂園正門", tags: ["walk", "jr"], how: "鶯谷 → 山手線外迴到東京站（約 10 分）→ 京葉線到舞濱（約 15 分）→ 步行約 10 分", cost: "Suica 實扣", note: "東京站轉京葉線月台很深，轉車留 10 分。", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%A8%82%E5%9C%92", mapLabel: "東京迪士尼樂園" },
         { start: "08:25", end: "09:00", stay: "35 分", place: "開園前在正門等候", note: "12 月中旬多為 9:00–21:00，以官方日曆為準。這天在聖誕活動期間。" },
-        { start: "09:00", end: "21:00", stay: "12 小時", place: "東京迪士尼樂園", must: true, how: "園內步行", cost: "票價見官方當日", note: "聖誕煙火約 20:30，看完再離園。一日券尚未訂，平日聖誕也會滿，先買！", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%A8%82%E5%9C%92", mapLabel: "東京迪士尼樂園" },
-        { start: "21:00", end: "22:20", stay: "80 分", place: "回 The Barn Tokyo", tags: ["jr", "walk"], how: "舞濱 → 京葉線到東京 → 山手線到鶯谷北口 → 步行 4 分", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
+        { start: "09:00", end: "21:00", stay: "12 小時", place: "東京迪士尼樂園（午餐＋晚餐都在園內）", must: true, how: "園內步行", cost: "票價見官方當日", note: "午餐、晚餐都吃迪士尼。聖誕煙火約 20:30，看完再離園。一日券尚未訂，平日聖誕也會滿，先買！離園前可順便買明天早餐。", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%A8%82%E5%9C%92", mapLabel: "東京迪士尼樂園" },
+        { start: "21:00", end: "22:20", stay: "80 分", place: "回 The Barn Tokyo", tags: ["jr", "walk"], how: "舞濱 → 京葉線到東京 → 山手線到鶯谷北口 → 步行 4 分", cost: "Suica 實扣", note: "記得帶好明天早餐。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
       ],
     },
     {
-      date: "12/15", week: "二", title: "淺草和服攝影 → 晴空塔",
+      date: "12/15", week: "二", title: "淺草和服攝影 → 晴空塔 → 六本木聖誕",
       sticker: "07_556180740.png",
       routeImg: "route_day3.png",
-      routeUrl: "https://www.google.com/maps/dir/The+Barn+Tokyo/35.710452,139.797852/Sensoji+Temple/Tokyo+Skytree/The+Barn+Tokyo",
+      routeUrl: "https://www.google.com/maps/dir/35.710452,139.797852/Tokyo+Skytree/%E5%A5%BD%E9%A4%8A%E8%BB%92+%E6%A5%AD%E5%B9%B3/Roppongi+Hills+Oyane+Plaza/%E5%85%AD%E6%9C%AC%E6%9C%A8+%E8%94%A6%E5%B1%8B%E6%9B%B8%E5%BA%97/The+Barn+Tokyo",
       items: [
-        { start: "08:00", end: "09:45", stay: "1 小時 45 分", place: "起床、梳化準備", how: "The Barn Tokyo", note: "09:45 準時出門。" },
-        { start: "09:45", end: "10:00", stay: "15 分", place: "飯店 → 淺草雅プレミアム店", tags: ["taxi"], how: "搭計程車前往，10:00 抵達", cost: "車資另計", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草雅プレミアム店" },
-        { start: "10:00", end: "11:00", stay: "1 小時", place: "淺草雅プレミアム店換裝", must: true, cost: "依店家", note: "挑和服、著裝整理，準備 11:00 與攝影師會合。", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草雅プレミアム店" },
+        { start: "08:00", end: "08:30", stay: "30 分", place: "早餐｜前一晚買好", how: "The Barn Tokyo", note: "建議前一晚在迪士尼或便利店先買好。" },
+        { start: "08:30", end: "09:45", stay: "1 小時 15 分", place: "梳化準備", how: "The Barn Tokyo", note: "09:45 準時出門。" },
+        { start: "09:45", end: "10:00", stay: "15 分", place: "飯店 → 淺草駅前着物レンタル（雅）", tags: ["taxi"], how: "搭計程車前往，10:00 抵達", cost: "車資另計", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草駅前着物レンタル／雅" },
+        { start: "10:00", end: "11:00", stay: "1 小時", place: "淺草駅前着物レンタル換裝", must: true, cost: "依店家", note: "挑和服、著裝整理，準備 11:00 與攝影師會合。之後小吃以這間為中心、由近到遠走。", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草駅前着物レンタル／雅" },
         { start: "11:00", end: "12:00", stay: "1 小時", place: "和服外拍（攝影師同行）", must: true, note: "與攝影師約拍 1 小時。", map: "https://www.google.com/maps/search/?api=1&query=%E6%B7%BA%E8%8D%89%E5%AF%BA", mapLabel: "淺草寺" },
-        { start: "12:00", end: "14:30", stay: "2–2.5 小時", place: "穿和服自由吃東西、拍照", must: true, how: "淺草寺、仲見世通一帶", note: "邊逛邊吃午餐、拍照，預計到 14:00 或 14:30。", maps: [
-          { label: "淺草寺", url: "https://www.google.com/maps/search/?api=1&query=%E6%B7%BA%E8%8D%89%E5%AF%BA" },
-          { label: "仲見世通", url: "https://www.google.com/maps/search/?api=1&query=%E6%B7%BA%E8%8D%89%E4%BB%B2%E8%A6%8B%E4%B8%96%E9%80%9A" },
+        { start: "12:00", end: "14:30", stay: "2–2.5 小時", place: "午餐｜淺草小吃（由近到遠）＋穿和服拍照", must: true, how: "以着物店為起點，往雷門／仲見世再往北，盡量順路", note: "不用全吃完，依體力選幾家。順序已依距離由近到遠排好。", maps: [
+          { label: "① 銅鑼燒 亀十（約100m）", url: "https://maps.app.goo.gl/8UjdkXU1KrjDPJFd8" },
+          { label: "② 淺草吉備糰子 AZUMA（約180m）", url: "https://maps.app.goo.gl/EGp5QAGGNtksVtEN9" },
+          { label: "③ KIELO COFFEE ASAKUSA（約220m）", url: "https://maps.app.goo.gl/93NmvGejkRYMQdW89" },
+          { label: "④ Giraffa 淺草店 咖哩麵包（約510m）", url: "https://maps.app.goo.gl/VqYBadeE2eKb8pGb6" },
+          { label: "⑤ 淺草茶屋 束ねのし（約520m）", url: "https://maps.app.goo.gl/S5mnqE1weCpKHusk7" },
+          { label: "⑥ 寿々喜園 淺草本店（約660m）", url: "https://maps.app.goo.gl/tg3xYrskCfeqUU29A" },
         ]},
-        { start: "14:30", end: "15:40", stay: "1 小時 10 分", place: "歸還和服、淺草附近逛逛", how: "淺草雅プレミアム店、淺草周邊", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草雅プレミアム店" },
+        { start: "14:30", end: "15:40", stay: "1 小時 10 分", place: "歸還和服、淺草附近逛逛", how: "回到淺草駅前着物レンタル", map: "https://maps.app.goo.gl/2eKF7CCKiqNbGo9C6", mapLabel: "淺草駅前着物レンタル／雅" },
         { start: "15:40", end: "16:00", stay: "20 分", place: "淺草 → 東京晴空塔", tags: ["tobu"], how: "東武晴空塔線 1 站約 5 分，16:00 抵達", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94", mapLabel: "東京晴空塔" },
         { start: "16:00", end: "16:30", stay: "30 分", place: "晴空塔檢票入場", must: true, cost: "門票另購", note: "16:00–16:30 區間進場檢票。", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94", mapLabel: "東京晴空塔" },
         { start: "16:30", end: "18:00", stay: "1 小時 30 分", place: "晴空塔展望台（夕陽與夜景）", must: true, note: "12 月日落早，這個時段剛好把夕陽和夜景一次看完。" },
-        { start: "18:00", end: "", stay: "彈性", place: "隨機行程／晚餐", note: "晴空塔 Solamachi 或周邊自由安排。", map: "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E8%A1%97%E9%81%93+Tokyo+Solamachi", mapLabel: "晴空街道 Solamachi" },
-        { start: "晚間", end: "", stay: "約 45 分", place: "回 The Barn Tokyo 休息", tags: ["tobu", "metro", "jr"], how: "東武回淺草 → 銀座線到上野 → 山手線到鶯谷（或搭計程車）", cost: "Suica 實扣", note: "結束這天行程。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
+        { start: "18:00", end: "19:00", stay: "約 1 小時", place: "晚餐｜好養軒（炸豬排）", must: true, how: "押上站 A2 出口步行約 1 分，業平 3-15-6", note: "下町炸豬排店。晚餐約 17:00–21:00，建議先訂或 round 18:00 到。", map: "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E9%A4%8A%E8%BB%92+%E6%A5%AD%E5%B9%B33-15-6", mapLabel: "好養軒" },
+        { start: "19:00", end: "19:40", stay: "約 40 分", place: "晴空塔／押上 → 六本木ヒルズ", tags: ["metro"], how: "押上半藏門線 → 永田町轉南北線到六本木一丁目，或大江戸線到六本木；趕時間可搭計程車", cost: "Suica 實扣", note: "目標約 19:40 到大屋根プラザ。", map: "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA+%E5%A4%A7%E5%B1%8B%E6%A0%B9%E3%83%97%E3%83%A9%E3%82%B6", mapLabel: "六本木ヒルズ 大屋根プラザ" },
+        { start: "19:40", end: "20:30", stay: "約 50 分", place: "六本木ヒルズ 聖誕市集", must: true, how: "大屋根プラザ（六本木6-10-1）", note: "2026/11/21–12/25，每天 11:00–21:00，免費入場。熱飲、德國攤位逛逛即可。", map: "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA+%E5%A4%A7%E5%B1%8B%E6%A0%B9%E3%83%97%E3%83%A9%E3%82%B6", mapLabel: "聖誕市集／大屋根プラザ" },
+        { start: "20:30", end: "21:15", stay: "約 45 分", place: "けやき坂夜景＋六本木 蔦屋書店拍照", must: true, how: "市集旁けやき坂散步，到蔦屋書店附近拍燈樹＋東京鐵塔", note: "けやき坂イルミ約 17:00–22:00。蔦屋書店附近是經典拍照點。", maps: [
+          { label: "六本木 蔦屋書店（燈樹＋鐵塔）", url: "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8+%E8%94%A6%E5%B1%8B%E6%9B%B8%E5%BA%97" },
+          { label: "けやき坂通り", url: "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8+%E3%81%91%E3%82%84%E3%81%8D%E5%9D%82%E9%80%9A%E3%82%8A" },
+          { label: "聖誕市集／大屋根プラザ", url: "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA+%E5%A4%A7%E5%B1%8B%E6%A0%B9%E3%83%97%E3%83%A9%E3%82%B6" },
+        ]},
+        { start: "21:15", end: "22:00", stay: "約 45 分", place: "回 The Barn Tokyo", tags: ["metro", "jr"], how: "日比谷線／大江戸線轉山手線到鶯谷，或計程車", cost: "Suica 實扣／車資另計", note: "結束這天行程。", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
       ],
     },
     {
-      date: "12/16", week: "三", title: "明治神宮 → 原宿 → 澀谷 → 新宿",
+      date: "12/16", week: "三", title: "PATH 早餐 → 明治神宮 → 原宿 → 叙々苑 → 新宿 → EDW yellow",
       sticker: "10_556180743.png",
       routeImg: "route_day4.png",
-      routeUrl: "https://www.google.com/maps/dir/The+Barn+Tokyo/Meiji+Jingu/Laforet+Harajuku/Shibuya+Crossing/NEWoMan+Shinjuku/The+Barn+Tokyo",
+      routeUrl: "https://www.google.com/maps/dir/The+Barn+Tokyo/PATH+Tomigaya/Meiji+Jingu/Laforet+Harajuku/%E5%8F%99%E3%80%85%E8%8B%91+%E6%96%B0%E5%AE%BF%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E5%BA%97/NEWoMan+Shinjuku/EDW+yellow+Shibuya/The+Barn+Tokyo",
       items: [
-        { start: "08:15", end: "08:50", stay: "35 分", place: "飯店 → 原宿", tags: ["jr"], how: "鶯谷北口搭山手線內迴到原宿，全程約 30 分", cost: "Suica 實扣", note: "先到最西邊，之後一路往新宿，晚上直接坐回鶯谷。", map: "https://www.google.com/maps/search/?api=1&query=JR%E5%8E%9F%E5%AE%BF%E7%AB%99", mapLabel: "原宿站" },
-        { start: "08:50", end: "10:10", stay: "80 分", place: "明治神宮", must: true, how: "由原宿站步行進入", cost: "免費", note: "早上人比較少。", map: "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE", mapLabel: "明治神宮" },
-        { start: "10:10", end: "11:00", stay: "50 分", place: "竹下通", note: "Laforet 約 11:00 開門，先逛竹下通。", map: "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%AE%BF%E7%AB%B9%E4%B8%8B%E9%80%9A", mapLabel: "竹下通" },
-        { start: "11:00", end: "12:30", stay: "90 分", place: "Laforet", must: true, how: "原宿、表參道這一側", note: "購物清單上的店，營業時間出發前再確認。", map: "https://www.google.com/maps/search/?api=1&query=Laforet+%E5%8E%9F%E5%AE%BF", mapLabel: "Laforet 原宿" },
-        { start: "12:30", end: "13:20", stay: "50 分", place: "午餐（原宿）" },
-        { start: "13:20", end: "13:40", stay: "20 分", place: "原宿 → 澀谷", tags: ["walk", "jr"], how: "步行約 15 分，或山手線 1 站", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=%E6%BE%80%E8%B0%B7%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3", mapLabel: "澀谷站" },
-        { start: "13:40", end: "16:30", stay: "2 小時 50 分", place: "澀谷", how: "十字路口、中心街、宮下公園", note: "SHIBUYA SKY 沒有訂位，今天不排。", maps: [
-          { label: "澀谷十字路口", url: "https://www.google.com/maps/search/?api=1&query=%E6%BE%80%E8%B0%B7%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3" },
-          { label: "澀谷中心街", url: "https://www.google.com/maps/search/?api=1&query=%E6%BE%80%E8%B0%B7%E4%B8%AD%E5%BF%83%E8%A1%97" },
-          { label: "宮下公園", url: "https://www.google.com/maps/search/?api=1&query=MIYASHITA+PARK+%E6%BE%80%E8%B0%B7" },
-        ]},
-        { start: "16:30", end: "16:50", stay: "20 分", place: "澀谷 → 新宿", tags: ["jr"], how: "山手線 2 站約 7 分", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=JR%E6%96%B0%E5%AE%BF%E7%AB%99", mapLabel: "新宿站" },
-        { start: "16:50", end: "20:00", stay: "3 小時", place: "新宿 Lumine、Lumine Est、NEWoMan", must: true, note: "Lumine Est 偏少女。多半營業到 21:00 前後。", maps: [
+        { start: "07:30", end: "08:05", stay: "35 分", place: "飯店 → PATH（代々木公園／富ヶ谷）", tags: ["jr", "metro"], how: "鶯谷 → 山手線到原宿／澀谷，再轉千代田線代々木公園站，步行約 4 分", cost: "Suica 實扣", note: "12/16 星期三有開早餐（一、二公休）。熱門店，建議開門前後到。", map: "https://www.google.com/maps/search/?api=1&query=PATH+%E3%83%91%E3%82%B9+%E5%AF%8C%E3%83%B6%E8%B0%B71-44-2", mapLabel: "PATH（パス）" },
+        { start: "08:05", end: "09:20", stay: "約 75 分", place: "早餐｜PATH（パス）", must: true, how: "東京都渋谷区富ヶ谷1-44-2 A-FLAT 1F", note: "名物 Dutch Pancake。可能要排隊。", map: "https://www.google.com/maps/search/?api=1&query=PATH+%E3%83%91%E3%82%B9+%E5%AF%8C%E3%83%B6%E8%B0%B71-44-2", mapLabel: "PATH（パス）" },
+        { start: "09:20", end: "09:40", stay: "20 分", place: "PATH → 明治神宮", tags: ["walk"], how: "往原宿／明治神宮方向步行約 15–20 分", map: "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE", mapLabel: "明治神宮" },
+        { start: "09:40", end: "10:50", stay: "70 分", place: "明治神宮", must: true, how: "由原宿側進入", cost: "免費", note: "早上人比較少。", map: "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE", mapLabel: "明治神宮" },
+        { start: "10:50", end: "11:30", stay: "40 分", place: "竹下通", note: "Laforet 約 11:00 開門，先逛竹下通。", map: "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%AE%BF%E7%AB%B9%E4%B8%8B%E9%80%9A", mapLabel: "竹下通" },
+        { start: "11:30", end: "13:10", stay: "100 分", place: "Laforet", must: true, how: "原宿、表參道這一側", note: "購物清單上的店。午餐約在新宿，這邊先逛完再移動。", map: "https://www.google.com/maps/search/?api=1&query=Laforet+%E5%8E%9F%E5%AE%BF", mapLabel: "Laforet 原宿" },
+        { start: "13:10", end: "13:50", stay: "40 分", place: "原宿 → 叙々苑 新宿歌舞伎町店", tags: ["jr", "walk"], how: "山手線原宿 → 新宿，再往歌舞伎町步行約 10 分", cost: "Suica 實扣", note: "目標 14:00 入座，建議先預約。", map: "https://www.google.com/maps/search/?api=1&query=%E5%8F%99%E3%80%85%E8%8B%91+%E6%96%B0%E5%AE%BF%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E5%BA%97", mapLabel: "叙々苑 新宿歌舞伎町店" },
+        { start: "14:00", end: "15:30", stay: "約 1.5 小時", place: "午餐｜叙々苑 新宿歌舞伎町店", must: true, how: "歌舞伎町1-18-8 モナミビル 9F", note: "你指定 14:00。午市大約到 15:00，建議提前訂位。", map: "https://www.google.com/maps/search/?api=1&query=%E5%8F%99%E3%80%85%E8%8B%91+%E6%96%B0%E5%AE%BF%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E5%BA%97", mapLabel: "叙々苑 新宿歌舞伎町店" },
+        { start: "15:30", end: "18:30", stay: "3 小時", place: "新宿 Lumine、Lumine Est、NEWoMan", must: true, note: "Lumine Est 偏少女。多半營業到 21:00 前後。", maps: [
           { label: "Lumine Est", url: "https://www.google.com/maps/search/?api=1&query=LUMINE+EST+%E6%96%B0%E5%AE%BF" },
           { label: "Lumine 1/2", url: "https://www.google.com/maps/search/?api=1&query=LUMINE+2+%E6%96%B0%E5%AE%BF" },
           { label: "NEWoMan", url: "https://www.google.com/maps/search/?api=1&query=NEWoMan+%E6%96%B0%E5%AE%BF" },
         ]},
-        { start: "20:00", end: "21:00", stay: "1 小時", place: "晚餐（新宿）" },
-        { start: "21:00", end: "21:40", stay: "40 分", place: "回 The Barn Tokyo", tags: ["jr", "walk"], how: "山手線外迴，新宿到鶯谷約 23 分，北口步行 4 分", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
+        { start: "18:30", end: "18:50", stay: "20 分", place: "新宿 → 澀谷（EDW yellow）", tags: ["jr"], how: "山手線 2 站約 7 分，再步行到宇田川町", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=EDW+yellow+%E6%B8%8B%E8%B0%B7+%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA26-5", mapLabel: "EDW yellow" },
+        { start: "18:50", end: "20:20", stay: "約 1.5 小時", place: "晚餐｜EDW yellow（Espresso D' Works yellow）", must: true, how: "渋谷区宇田川町26-5 育真ビル B1F（109 附近）", note: "名物蛋包飯；熱門時可能排隊。店在澀谷，不在新宿。", map: "https://www.google.com/maps/search/?api=1&query=EDW+yellow+%E6%B8%8B%E8%B0%B7+%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA26-5", mapLabel: "EDW yellow" },
+        { start: "20:20", end: "21:10", stay: "約 50 分", place: "回 The Barn Tokyo", tags: ["jr", "walk"], how: "山手線外迴，澀谷到鶯谷約 25–30 分，北口步行 4 分", cost: "Suica 實扣", map: "https://www.google.com/maps/search/?api=1&query=The+Barn+Tokyo+3+Chome-12-16+Negishi+Taito+City+Tokyo", mapLabel: "The Barn Tokyo" },
       ],
     },
     {
@@ -165,7 +181,7 @@ const TRIP = {
       routeImg: "route_day5.png",
       routeUrl: "https://www.google.com/maps/dir/The+Barn+Tokyo/Keisei+Nippori+Station/Narita+Airport+Terminal+2",
       items: [
-        { start: "08:00", end: "08:45", stay: "45 分", place: "飯店附近早餐" },
+        { start: "08:00", end: "08:45", stay: "45 分", place: "早餐｜待定", note: "路上買或飯店附近，之後指定再換上。" },
         { start: "08:45", end: "09:20", stay: "35 分", place: "退房、把行李提出來", how: "飯店櫃檯", note: "最晚 11:00 可退，但 10:05 的車要 09:25 出門。" },
         { start: "09:25", end: "09:45", stay: "20 分", place: "飯店 → 日暮里京成月台", tags: ["walk", "jr"], how: "鶯谷搭山手線內迴 1 站到日暮里，轉京成月台。直走約 12 分也可以。", cost: "Suica 實扣", note: "09:45 前站到月台。", map: "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E6%88%90%E6%97%A5%E6%9A%AE%E9%87%8C%E7%AB%99", mapLabel: "京成日暮里站" },
         { start: "10:05", end: "10:53", stay: "48 分", place: "日暮里 → 成田第 2 航廈", tags: ["skyliner"], how: "Skyliner 127 號，停青砥、新鎌ヶ谷", cost: "¥2,580／人", note: "平日時刻，指定席。若錯過，下一班 29 號 10:25 開、11:01 到。", map: "https://www.google.com/maps/search/?api=1&query=%E6%88%90%E7%94%B0%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC2%E8%88%AA%E5%BB%88", mapLabel: "成田第2航廈" },
@@ -413,6 +429,11 @@ section{padding-top:36px;scroll-margin-top:calc(var(--nav-h) + 4px)}
 .route-img-wrap{position:relative;border-radius:var(--r-md);overflow:hidden;border:2.5px solid var(--ink);background:#F5EFE4;cursor:zoom-in}
 .route-img{display:block;width:100%;height:auto;transition:transform .25s ease}
 .route-img-wrap:hover .route-img{transform:scale(1.01)}
+.route-extra{margin-top:16px;display:grid;gap:14px}
+.route-subtitle{
+  display:inline-block;margin:0 0 8px;padding:3px 12px;font-size:15px;font-weight:normal;
+  background:var(--yellow);border:2px solid var(--ink);border-radius:999px;
+}
 .route-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
 .route-tip{font-size:13px;color:var(--ink-soft)}
 .lightbox{
@@ -816,18 +837,35 @@ html.reduce-motion *,html.reduce-motion *::before,html.reduce-motion *::after{an
       t.tabIndex = i === idx ? 0 : -1;
     });
     const src = STICKER_DIR + esc(d.routeImg);
+    const extras = Array.isArray(d.extraRouteImgs) ? d.extraRouteImgs : [];
+    const extrasHTML = extras.length ? `
+      <div class="route-extra">
+        ${extras.map((ex, ei) => {
+          const exSrc = STICKER_DIR + esc(ex.img);
+          return `
+            <div>
+              <h3 class="route-subtitle">${esc(ex.title)}</h3>
+              <div class="route-img-wrap" data-lb-src="${exSrc}" data-lb-alt="${esc(ex.title)}" title="點擊放大檢視">
+                <img class="route-img" src="${exSrc}" alt="${esc(ex.title)}" loading="lazy">
+              </div>
+            </div>`;
+        }).join("")}
+      </div>` : "";
     routePanelEl.innerHTML = `
-      <div class="route-img-wrap" id="routeImgWrap" title="點擊放大檢視">
+      <div class="route-img-wrap" data-lb-src="${src}" data-lb-alt="Day ${idx + 1} ${esc(d.title)} 路線導覽圖" title="點擊放大檢視">
         <img class="route-img" src="${src}" alt="Day ${idx + 1} ${esc(d.title)} 路線導覽圖" loading="lazy">
       </div>
+      ${extrasHTML}
       <div class="route-foot">
-        <span class="route-tip">🔍 點擊圖片可放大檢視路線細節</span>
+        <span class="route-tip">🔍 點擊任一張圖片可放大檢視路線細節</span>
         ${d.routeUrl ? `<a class="map-link" href="${esc(d.routeUrl)}" target="_blank" rel="noopener">🧭 在 Google Maps 開啟當日完整路線</a>` : ""}
       </div>`;
-    $("#routeImgWrap").addEventListener("click", () => {
-      lightboxImg.src = src;
-      lightboxImg.alt = `Day ${idx + 1} ${d.title} 路線導覽圖`;
-      lightboxEl.classList.add("open");
+    routePanelEl.querySelectorAll(".route-img-wrap").forEach((wrap) => {
+      wrap.addEventListener("click", () => {
+        lightboxImg.src = wrap.dataset.lbSrc;
+        lightboxImg.alt = wrap.dataset.lbAlt;
+        lightboxEl.classList.add("open");
+      });
     });
   }
 
